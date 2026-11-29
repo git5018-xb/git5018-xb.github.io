@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:42:37.411+08:00",
+  "updatedAt": "2026-11-30T00:59:33.133+08:00",
   "cadence": "北京时间大约每 2 小时检查一次。不是按秒刷新。",
   "note": "只记录官网标题和链接。看到新公告不会自动写入职位库，也不会编造岗位、工资或报名人数。职位仍以 2026-10-30 入库的招考简章为准，直到有新的官方职位表。",
   "sources": [
@@ -28,8 +28,18 @@
       "found": 8
     }
   ],
-  "newCount": 0,
+  "newCount": 1,
   "hits": [
+    {
+      "id": "97e92c9febc4f4de",
+      "title": "中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行",
+      "url": "http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?id=8a81f6d0a19a42e801a226c4f76c0010",
+      "source": "国家公务员局2027国考专题",
+      "published": "2026-11-29",
+      "kind": "公告",
+      "firstSeen": "2026-11-30T00:59:33.133+08:00",
+      "isNew": true
+    },
     {
       "id": "5420c34330d5a9b9",
       "title": "中央机关及其直属机构2027年度考试录用公务员报名确认及准考证打印咨询电话",
@@ -114,16 +124,6 @@
       "id": "6174a78fe16e86f5",
       "title": "2027年度国家金融监督管理总局招考职位专业科目笔试考试大纲",
       "url": "http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?id=8a81f6d8a129c66701a1335b58c700c4",
-      "source": "国家公务员局2027国考专题",
-      "published": "2026-10-13",
-      "kind": "公告",
-      "firstSeen": "2026-11-14T00:33:12.619+08:00",
-      "isNew": false
-    },
-    {
-      "id": "bc6fdf75bbb3dd47",
-      "title": "2027年度8个非通用语职位外语水平测试考试大纲",
-      "url": "http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?id=8a81f6d9a129c68f01a13352ab4900c3",
       "source": "国家公务员局2027国考专题",
       "published": "2026-10-13",
       "kind": "公告",
