@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:03:44.323+08:00",
+  "updatedAt": "2026-12-01T05:19:34.536+08:00",
   "cadence": "每个工作时段约 2 小时检查一次官方网站（不是按秒刷新）",
   "note": "只收录官方页面上的招聘/招考标题。没有岗位表时不会编造体育教师岗位，也不会自行标事业编。",
   "sources": [
@@ -39,9 +39,9 @@
       "id": "szeb",
       "name": "深圳市教育局公办学校招聘",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/",
-      "ok": false,
-      "error": "fetch failed",
-      "found": 0
+      "ok": true,
+      "error": null,
+      "found": 14
     },
     {
       "id": "yuexiu",
@@ -57,7 +57,7 @@
       "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/",
       "ok": true,
       "error": null,
-      "found": 8
+      "found": 7
     },
     {
       "id": "fuzhou",
@@ -68,9 +68,19 @@
       "found": 0
     }
   ],
-  "peNew": 0,
+  "peNew": 1,
   "newCount": 80,
   "hits": [
+    {
+      "id": "e07d7368f85d4b93",
+      "title": "深圳市公办中小学2026年5月公开招聘体育教练员深圳实验学校岗位拟聘人员公示",
+      "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/content/post_13089088.html",
+      "peMention": true,
+      "kind": "公示",
+      "source": "深圳市教育局公办学校招聘",
+      "foundAt": "2026-12-01T05:19:34.536+08:00",
+      "new": true
+    },
     {
       "id": "27a4161b06c9fc98",
       "title": "越秀区光塔街公开招聘退管专职工作人员公告 2026-11-26",
@@ -855,16 +865,6 @@
       "id": "3061782e77e18670",
       "title": "深圳市第二特殊教育学校关于深圳市公办中小学2025年11月公开招聘教师拟聘人员公示（一）",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/content/post_12982175.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "深圳市教育局公办学校招聘",
-      "foundAt": "2026-09-15T19:38:53.986+08:00",
-      "new": true
-    },
-    {
-      "id": "5a8be0fec9be9c1f",
-      "title": "深圳市高级中学面向2026年应届毕业生公开招聘教师拟聘人员公示（四）",
-      "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/content/post_12982114.html",
       "peMention": false,
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
