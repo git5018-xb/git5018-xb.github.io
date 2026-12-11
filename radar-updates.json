@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:33:21.904+08:00",
+  "updatedAt": "2026-12-11T22:56:24.518+08:00",
   "cadence": "每个工作时段约 2 小时检查一次官方网站（不是按秒刷新）",
   "note": "只收录官方页面上的招聘/招考标题。没有岗位表时不会编造体育教师岗位，也不会自行标事业编。",
   "sources": [
@@ -39,9 +39,9 @@
       "id": "szeb",
       "name": "深圳市教育局公办学校招聘",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/",
-      "ok": true,
-      "error": null,
-      "found": 13
+      "ok": false,
+      "error": "fetch failed",
+      "found": 0
     },
     {
       "id": "yuexiu",
@@ -57,7 +57,7 @@
       "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/",
       "ok": true,
       "error": null,
-      "found": 7
+      "found": 6
     },
     {
       "id": "fuzhou",
@@ -71,6 +71,16 @@
   "peNew": 1,
   "newCount": 80,
   "hits": [
+    {
+      "id": "c0f8f69e9c4ee3da",
+      "title": "珠海城市职业技术学院2026年公开招聘事业编制教师公告",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3966460.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-12-11T22:56:24.518+08:00",
+      "new": true
+    },
     {
       "id": "8cf0de54c1c5ff1e",
       "title": "深圳外国语学校高中园关于深圳市公办中小学2025年11月和2026年6月公开招聘教师拟聘人员公示",
@@ -859,16 +869,6 @@
       "kind": "招聘公告",
       "source": "西安市人民政府招考信息",
       "foundAt": "2026-09-19T18:52:36.543+08:00",
-      "new": true
-    },
-    {
-      "id": "b1525b311b690500",
-      "title": "深圳市育新学校2026年6月面向2026年应届毕业生公开招聘教师拟聘人员名单公示",
-      "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/content/post_12988683.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "深圳市教育局公办学校招聘",
-      "foundAt": "2026-09-18T12:37:10.110+08:00",
       "new": true
     }
   ]
