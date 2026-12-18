@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:09:53.072+08:00",
+  "updatedAt": "2026-12-18T20:33:02.232+08:00",
   "cadence": "每个工作时段约 2 小时检查一次官方网站（不是按秒刷新）",
   "note": "只收录官方页面上的招聘/招考标题。没有岗位表时不会编造体育教师岗位，也不会自行标事业编。",
   "sources": [
@@ -71,6 +71,16 @@
   "peNew": 1,
   "newCount": 80,
   "hits": [
+    {
+      "id": "000cbcbacc298d8e",
+      "title": "华乐街2026年公开招聘辅助人员公告 2026-12-18",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_11160506.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-12-18T20:33:02.232+08:00",
+      "new": true
+    },
     {
       "id": "7b85df12b1260466",
       "title": "珠海市教育局2026年面向社会公开招聘直属学校学科竞赛教练公告",
@@ -855,16 +865,6 @@
       "id": "2482f2a531f38ff6",
       "title": "2025年蓝田县事业单位公开招聘（募）工作人员体检考察安排的公告",
       "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1930556335002861569.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-09-19T18:52:36.543+08:00",
-      "new": true
-    },
-    {
-      "id": "1c1cb18ec46ff970",
-      "title": "2025年西安市秦岭生态环境保护管理局事业单位公开招聘工作人员面试公告",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1932273817761640450.html",
       "peMention": false,
       "kind": "招聘公告",
       "source": "西安市人民政府招考信息",
