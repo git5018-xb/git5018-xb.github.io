@@ -1,0 +1,17 @@
+{
+  "id": "/github-daily/",
+  "name": "GitHub 日报",
+  "short_name": "GitHub 日报",
+  "description": "每天几分钟，看 GitHub 上出了什么新东西。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b4f94",
+  "theme_color": "#1b4f94",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

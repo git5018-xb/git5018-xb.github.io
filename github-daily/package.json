@@ -1,0 +1,13 @@
+{
+  "name": "github-daily",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "scan": "node scan/scan.js"
+  },
+  "dependencies": {
+    "@browsermt/bergamot-translator": "0.4.9"
+  }
+}

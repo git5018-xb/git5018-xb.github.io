@@ -1,0 +1,77 @@
+name: GitHub 日报
+on:
+  schedule:
+    # 排得密是因为 GitHub 会跳过一部分定时任务；距上次更新不足 100 分钟时下面会自动跳过
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "github-daily/scan/**"
+      - "github-daily/core.js"
+      - "github-daily/package-lock.json"
+      - ".github/workflows/github-daily.yml"
+permissions:
+  contents: write
+concurrency:
+  group: github-daily
+  cancel-in-progress: false
+defaults:
+  run:
+    working-directory: github-daily
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: 看看是否该更新
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            node scan/scan.js --due
+          else
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: 取回翻译模型
+        if: steps.check.outputs.due == 'true'
+        uses: actions/cache@v4
+        with:
+          path: github-daily/.cache/model
+          key: github-daily-model-${{ hashFiles('github-daily/scan/translate.js') }}
+      - name: 取回星数快照
+        if: steps.check.outputs.due == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: github-daily/.cache/snaps.json
+          key: github-daily-snaps-${{ github.run_id }}
+          restore-keys: github-daily-snaps-
+      - name: 测试
+        if: steps.check.outputs.due == 'true'
+        run: npm ci --ignore-scripts --no-fund --no-audit && npm test
+      - name: 抓取、翻译、统计涨星
+        if: steps.check.outputs.due == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scan/scan.js
+      - name: 存下星数快照
+        if: steps.check.outputs.due == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: github-daily/.cache/snaps.json
+          key: github-daily-snaps-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: 写回网站
+        if: steps.check.outputs.due == 'true'
+        run: |
+          git config user.name "github-daily-bot"
+          git config user.email "github-daily@users.noreply.github.com"
+          git add data.json
+          git commit -m "GitHub 日报：$(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

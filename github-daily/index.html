@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="description" content="每天几分钟，看 GitHub 上出了什么新东西。">
+<meta name="theme-color" content="#1b4f94" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f2f5c" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GitHub 日报">
+<title>GitHub 日报</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preload" href="fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <h1>GitHub 日报</h1>
+    <p id="today"></p>
+    <button id="refresh" type="button">刷新</button>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="栏目">
+  <a href="#hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V11M10 19V5M16 19v-6M21 19H2"/></svg>热门</a>
+  <a href="#research"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14" cy="4.5" r="2"/><path d="M6 10l5-2.5 3 3.5 4 1M11 7.500 9.500 13l4 3-1 5.500M9.500 13 8 17l-4 1"/></svg>研究</a>
+  <a href="#official"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 4.500V5.500L7 10zM18.500 9.500a4 4 0 0 1 0 5"/></svg>官方</a>
+  <a href="#saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4.500L6 20z"/></svg>收藏</a>
+</nav>
+
+<main id="main" tabindex="-1">
+  <noscript><p class="note">这个页面需要打开 JavaScript 才能显示内容。</p></noscript>
+</main>
+
+<footer class="foot">
+  <details id="install">
+    <summary>怎么放到手机桌面</summary>
+    <p>iPhone：用 Safari 打开这个页面，点底部的分享按钮，再点“添加到主屏幕”。</p>
+    <p>安卓：用 Chrome 打开这个页面，点右上角菜单，再点“添加到主屏幕”或“安装应用”。</p>
+  </details>
+  <details>
+    <summary>内容从哪里来</summary>
+    <p>项目来自 GitHub 的公开搜索，公告来自 GitHub 官方博客。新项目和研究两栏在打开页面时直接向 GitHub 取最新的；涨星、公告和中文翻译由定时任务更新，一般几小时一次。</p>
+    <p>中文是机器翻译的，专业词可能不准，请以英文原文为准。成人内容、引流广告、博彩、盗版和作弊类项目会自动过滤，可能有漏网或误删。</p>
+    <p>星数只说明有多少人点了星标，不代表项目可靠。安装陌生项目前请先看清楚。</p>
+    <p>这是个人做的小工具，和 GitHub 公司没有关系。</p>
+  </details>
+</footer>
+
+<button id="more" class="pill" type="button" hidden>有新内容，点这里显示</button>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
