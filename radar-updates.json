@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:50:01.417+08:00",
-  "cadence": "每个工作时段约 2 小时检查一次官方网站（不是按秒刷新）",
+  "updatedAt": "2026-12-23T05:13:49.561+08:00",
+  "cadence": "白天每隔几小时检查一次官方网站（不是按秒刷新）",
   "note": "只收录官方页面上的招聘/招考标题。没有岗位表时不会编造体育教师岗位，也不会自行标事业编。",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "ok": true,
       "error": null,
       "found": 13,
-      "lastOk": "2026-12-22T23:50:01.417+08:00"
+      "lastOk": "2026-12-23T05:13:49.561+08:00"
     },
     {
       "id": "xa-h2",
@@ -19,14 +19,14 @@
       "ok": true,
       "error": null,
       "found": 4,
-      "lastOk": "2026-12-22T23:50:01.417+08:00"
+      "lastOk": "2026-12-23T05:13:49.561+08:00"
     },
     {
       "id": "gaoxin",
       "name": "西安高新区通知公告",
       "url": "https://xdz.xa.gov.cn/xwzx/tzgg/1.html",
       "ok": false,
-      "error": "fetch failed",
+      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
       "found": 0,
       "lastOk": "2026-11-27T16:16:33.925+08:00"
     },
@@ -35,7 +35,7 @@
       "name": "西安市教育局",
       "url": "https://edu.xa.gov.cn/",
       "ok": false,
-      "error": "fetch failed",
+      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
       "found": 0,
       "lastOk": "2026-11-27T16:16:33.925+08:00"
     },
@@ -44,7 +44,7 @@
       "name": "深圳市教育局公办学校招聘",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/",
       "ok": false,
-      "error": "fetch failed",
+      "error": "连不上（ERR_SSL_BAD_ECPOINT）",
       "found": 0,
       "lastOk": "2026-12-11T03:33:21.904+08:00"
     },
@@ -55,7 +55,7 @@
       "ok": true,
       "error": null,
       "found": 18,
-      "lastOk": "2026-12-22T23:50:01.417+08:00"
+      "lastOk": "2026-12-23T05:13:49.561+08:00"
     },
     {
       "id": "zhuhai",
@@ -64,7 +64,7 @@
       "ok": true,
       "error": null,
       "found": 6,
-      "lastOk": "2026-12-22T23:50:01.417+08:00"
+      "lastOk": "2026-12-23T05:13:49.561+08:00"
     },
     {
       "id": "fuzhou",
@@ -73,11 +73,11 @@
       "ok": true,
       "error": null,
       "found": 0,
-      "lastOk": "2026-12-22T23:50:01.417+08:00"
+      "lastOk": "2026-12-23T05:13:49.561+08:00"
     }
   ],
-  "peNew": 1,
-  "newCount": 80,
+  "peNew": 0,
+  "newCount": 0,
   "hits": [
     {
       "id": "000cbcbacc298d8e",
@@ -87,7 +87,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-12-18T20:33:02.232+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "7b85df12b1260466",
@@ -97,7 +97,7 @@
       "kind": "招聘公告",
       "source": "珠海市公职招考",
       "foundAt": "2026-12-14T21:55:21.446+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "c0f8f69e9c4ee3da",
@@ -107,7 +107,7 @@
       "kind": "招聘公告",
       "source": "珠海市公职招考",
       "foundAt": "2026-12-11T22:56:24.518+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "8cf0de54c1c5ff1e",
@@ -117,7 +117,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-12-04T21:41:11.492+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "e07d7368f85d4b93",
@@ -127,7 +127,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-12-01T05:19:34.536+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "27a4161b06c9fc98",
@@ -137,7 +137,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-11-27T02:22:54.315+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "ef02cedde0c7be2d",
@@ -147,17 +147,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-11-26T16:06:55.843+08:00",
-      "new": true
-    },
-    {
-      "id": "58669498f8120685",
-      "title": "广州市越秀区光塔街2026年公开招聘辅助人员公告 2026-09-11",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_11001927.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-11-24T04:06:29.291+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "110dc7548f064d2b",
@@ -167,7 +157,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-11-23T15:26:32.146+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "e5dd884d14c9d516",
@@ -177,7 +167,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-11-23T15:26:32.146+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "7cf76451baab572d",
@@ -187,37 +177,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-11-23T15:26:32.146+08:00",
-      "new": true
-    },
-    {
-      "id": "19169e63e9c5ee6c",
-      "title": "越秀区机关事务管理局关于公开招聘辅助人员的公告 2026-09-10",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10999967.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-11-18T01:35:12.687+08:00",
-      "new": true
-    },
-    {
-      "id": "2f0625560ab1c131",
-      "title": "广州市越秀区人民政府梅花村街道办事处面向社会公开招聘辅助人员公告 2026-09-09",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10996499.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-11-17T15:48:20.970+08:00",
-      "new": true
-    },
-    {
-      "id": "7205e22cf7435b6e",
-      "title": "珠海市教育局2026年秋季面向社会公开招聘直属学校事业编制教师公告",
-      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3939150.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "珠海市公职招考",
-      "foundAt": "2026-11-17T02:26:41.470+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "0e31e427cf93bfc9",
@@ -227,7 +187,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-11-16T14:18:20.009+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "d7d741c268e66364",
@@ -237,7 +197,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-11-10T00:18:47.525+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "40fdb8e0eb8e91fb",
@@ -247,7 +207,7 @@
       "kind": "招聘公告",
       "source": "珠海市公职招考",
       "foundAt": "2026-11-09T14:14:32.688+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "73da75bebdde275e",
@@ -257,7 +217,7 @@
       "kind": "招聘公告",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-11-05T14:36:24.176+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "b0c004c9106d7ed5",
@@ -267,7 +227,7 @@
       "kind": "招聘公告",
       "source": "珠海市公职招考",
       "foundAt": "2026-11-04T00:09:55.275+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "0081b27141b79274",
@@ -277,7 +237,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-11-02T13:55:00.546+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "c6bde92504d918ca",
@@ -287,7 +247,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-29T20:53:25.024+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "39bbc13b31b7c4df",
@@ -297,7 +257,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-29T13:40:02.122+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "c0bb46a4be207c39",
@@ -307,7 +267,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-29T13:40:02.122+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "ccbeeefd6eca03d4",
@@ -317,7 +277,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-28T13:32:11.711+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "728c81509dd0e890",
@@ -327,7 +287,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-10-23T12:41:19.444+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "0edf9879294e96b9",
@@ -337,7 +297,7 @@
       "kind": "招聘公告",
       "source": "珠海市公职招考",
       "foundAt": "2026-10-22T19:43:58.406+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "c2610a77c0d81baa",
@@ -347,7 +307,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-10-21T19:41:22.772+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "470810da22f4943c",
@@ -357,7 +317,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-21T12:38:12.473+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "d34d62957d4c9c6d",
@@ -367,37 +327,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-21T12:38:12.473+08:00",
-      "new": true
-    },
-    {
-      "id": "04d76ed0cc69705a",
-      "title": "登峰街道办事处公开招聘辅助人员公告 2026-08-31",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10984520.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-17T12:18:17.695+08:00",
-      "new": true
-    },
-    {
-      "id": "56aa7818072c8b37",
-      "title": "广州市越秀区农林街除四害消毒管理站关于公开招聘工作人员的公告 2026-08-07",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10956575.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-17T00:33:53.304+08:00",
-      "new": true
-    },
-    {
-      "id": "3fb104227ad3f856",
-      "title": "越秀区华乐街道办事处公开招聘综合救助窗口工作人员的公告 2026-07-23",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10914365.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-17T00:33:53.304+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "bf363ef5ec15e3ed",
@@ -407,7 +337,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-16T19:15:46.635+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "e556ca81ea3548a9",
@@ -417,67 +347,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-10-16T19:15:46.635+08:00",
-      "new": true
-    },
-    {
-      "id": "69d5fc7ab570bb11",
-      "title": "“百万英才汇南粤”——广州市越秀区教育局2026年上半年第二批公开招聘事业编制教师公告 2026-06-10",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10849865.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-16T12:24:30.881+08:00",
-      "new": true
-    },
-    {
-      "id": "75eb4d9559994cf9",
-      "title": "流花街2026年公开招聘辅助人员公告 2026-06-04",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10840947.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-16T00:54:37.339+08:00",
-      "new": true
-    },
-    {
-      "id": "137681dc44203e5e",
-      "title": "越秀区梅花村街道办事处面向社会公开招聘辅助人员公告 2026-06-01",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10836261.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-15T19:20:50.863+08:00",
-      "new": true
-    },
-    {
-      "id": "8ed0fb3fd48ed000",
-      "title": "广州市越秀区农林街道办事处关于公开招聘辅助人员的公告 2026-06-01",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10835460.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-15T12:30:14.336+08:00",
-      "new": true
-    },
-    {
-      "id": "4b4f9800e43873d9",
-      "title": "中共广州市越秀区纪委关于2026年公开招聘合同制工作人员笔试成绩及进入面试人员名单的公告 2026-05-13",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10810366.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-15T01:05:49.902+08:00",
-      "new": true
-    },
-    {
-      "id": "4825d54f65a97135",
-      "title": "越秀区梅花村街道办事处面向社会公开招聘辅助人员公告 2026-05-12",
-      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10809076.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "广州市越秀区招考",
-      "foundAt": "2026-10-14T19:44:46.762+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "7674ad4b6a4d5074",
@@ -487,7 +357,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-14T12:46:56.325+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "da3f98614a908220",
@@ -497,7 +367,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-10-13T23:54:29.316+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "15561c7917a8d9ed",
@@ -507,77 +377,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-10-13T14:43:08.985+08:00",
-      "new": true
-    },
-    {
-      "id": "ed82df05ab5ef310",
-      "title": "珠海城市职业技术学院2025年下半年公开招聘事业编制教师拟录用人员名...",
-      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3932047.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "珠海市公职招考",
-      "foundAt": "2026-10-12T23:14:16.764+08:00",
-      "new": true
-    },
-    {
-      "id": "8522a8812b42df18",
-      "title": "珠海市教育局2026年暑期面向社会公开招聘所属学校事业编制教师公告",
-      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3923121.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "珠海市公职招考",
-      "foundAt": "2026-10-12T13:49:28.339+08:00",
-      "new": true
-    },
-    {
-      "id": "85152baab4c1b884",
-      "title": "珠海市卫生健康局直属事业单位2026年公开招聘博士和高级职称人员公告",
-      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3922820.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "珠海市公职招考",
-      "foundAt": "2026-10-12T13:49:28.339+08:00",
-      "new": true
-    },
-    {
-      "id": "27071d727755a0fd",
-      "title": "中共珠海市委老干部局关于广东省事业单位2026年集中公开招聘高校毕业...",
-      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3919607.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "珠海市公职招考",
-      "foundAt": "2026-10-11T20:42:19.211+08:00",
-      "new": true
-    },
-    {
-      "id": "234b603d8c9b08c6",
-      "title": "珠海市北京师范大学香山中学2026年夏季面向社会公开招聘事业编制教师...",
-      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3918385.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "珠海市公职招考",
-      "foundAt": "2026-10-11T20:42:19.211+08:00",
-      "new": true
-    },
-    {
-      "id": "305ddacd3548c675",
-      "title": "珠海市技师学院关于广东省事业单位2026年集中公开招聘高校毕业生拟聘...",
-      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3912441.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "珠海市公职招考",
-      "foundAt": "2026-10-11T13:39:45.012+08:00",
-      "new": true
-    },
-    {
-      "id": "9331746d490aeff8",
-      "title": "珠海市投资服务署关于2026年集中公开招聘高校毕业生拟聘用人员名单的...",
-      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3911032.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "珠海市公职招考",
-      "foundAt": "2026-10-11T13:39:45.012+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "fe2d92a8eba8853c",
@@ -587,7 +387,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-10T20:24:47.608+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "2b982559fb5a9492",
@@ -597,27 +397,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-10-10T20:24:47.608+08:00",
-      "new": true
-    },
-    {
-      "id": "2f4a248a92b173a8",
-      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2026年下半年西安市事业单位公开招聘工作人员的公告",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2094612371989401601.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-09T14:02:07.638+08:00",
-      "new": true
-    },
-    {
-      "id": "8367b80bd024726c",
-      "title": "西安市委编办关于2026年所属事业单位公开招聘工作人员拟聘用人员的公示",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2079767900058054657.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-08T21:21:10.542+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "6a3e1ee9f862b233",
@@ -627,167 +407,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-10-08T21:21:10.542+08:00",
-      "new": true
-    },
-    {
-      "id": "fd279e0b0659566a",
-      "title": "西安市教育局关于2026年直属事业单位公开招聘工作人员第一批拟聘用人员的公示",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2079766721292980226.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-08T13:55:44.625+08:00",
-      "new": true
-    },
-    {
-      "id": "509ced5d850e95d3",
-      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2026年西安市事业单位公开招聘高层次及紧缺特殊专业人才的公告",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2054741847663222786.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-07T21:14:36.624+08:00",
-      "new": true
-    },
-    {
-      "id": "ec38da940649dc65",
-      "title": "中共西安市委组织部西安市人力资源和社会保障局关于削减和取消2026年西安市事业单位公开招聘（募）工作人员部分岗位招聘计划的公告",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2031938501023465473.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-07T13:50:52.668+08:00",
-      "new": true
-    },
-    {
-      "id": "ea46d8603ae659c9",
-      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2025年下半年西安市事业单位公开招聘工作人员笔试成绩查询和有关事项安排的公告",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1982998167804219394.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-06T21:17:48.786+08:00",
-      "new": true
-    },
-    {
-      "id": "bf236316deecf9d6",
-      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2025年下半年西安市事业单位公开招聘拟加分退役士兵情况的公示",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1978656381350744066.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-06T14:13:55.435+08:00",
-      "new": true
-    },
-    {
-      "id": "f59d72b74167de97",
-      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2025年下半年西安市事业单位公开招聘工作人员的公告",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1960179596680785922.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-05T22:28:25.819+08:00",
-      "new": true
-    },
-    {
-      "id": "39d53d41d09d4795",
-      "title": "西安市长安区人力资源和社会保障局关于2025年第二批长安区事业单位公开招聘工作人员拟聘用人员的公示",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1958722731298525185.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-05T13:30:43.141+08:00",
-      "new": true
-    },
-    {
-      "id": "46b4401b6cb294ee",
-      "title": "共青团西安市委员会关于2025年事业单位公开招聘拟聘用人员的公示",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1958721308632670210.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-04T20:15:58.493+08:00",
-      "new": true
-    },
-    {
-      "id": "d46cd7e50bfda739",
-      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2026年下半年西安市事业单位公开招聘工作人员的公告 市人事考试中心 2026-09-01",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2094612371989401601.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-04T13:45:32.200+08:00",
-      "new": true
-    },
-    {
-      "id": "0a5ea65c403d32f7",
-      "title": "西安市委编办关于2026年所属事业单位公开招聘工作人员拟聘用人员的公示 市人事考试中心 2026-07-21",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2079767900058054657.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-04T00:12:49.315+08:00",
-      "new": true
-    },
-    {
-      "id": "876788b65539f9f2",
-      "title": "西安市教育局关于2026年直属事业单位公开招聘工作人员第一批拟聘用人员的公示 市人事考试中心 2026-07-16",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2079766721292980226.html",
-      "peMention": false,
-      "kind": "公示",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-03T19:34:45.399+08:00",
-      "new": true
-    },
-    {
-      "id": "0c5e68e8a3342f51",
-      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2026年西安市事业单位公开招聘高层次及紧缺特殊专业人才的公告 市人事考试中心 2026-05-14",
-      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2054741847663222786.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "西安市人民政府招考信息",
-      "foundAt": "2026-10-03T13:12:03.181+08:00",
-      "new": true
-    },
-    {
-      "id": "98a210eec465a2fa",
-      "title": "附件1：2026年下半年西安市事业单位公开招聘工作人员岗位表",
-      "url": "http://1.85.18.184/1209014056234913794.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "2026下半年市事业单位招聘公告页",
-      "foundAt": "2026-10-02T20:26:29.281+08:00",
-      "new": true
-    },
-    {
-      "id": "ac1692ddc6ba1dec",
-      "title": "附件2：西安市2026年事业单位公开招聘自主就业退役士兵加分申请表.doc",
-      "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/01/202609011019243452627.doc",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "2026下半年市事业单位招聘公告页",
-      "foundAt": "2026-10-02T13:29:08.023+08:00",
-      "new": true
-    },
-    {
-      "id": "d8e2907402d35497",
-      "title": "附件3：事业单位公开招聘分类考试公共科目笔试考试大纲（2026年版）.pdf",
-      "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/01/202609011019300059074.pdf",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "2026下半年市事业单位招聘公告页",
-      "foundAt": "2026-10-01T21:05:38.497+08:00",
-      "new": true
-    },
-    {
-      "id": "51941a09f1294a08",
-      "title": "附件4：事业单位公开招聘违纪违规行为处理规定.doc",
-      "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/01/202609011021076919435.doc",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "2026下半年市事业单位招聘公告页",
-      "foundAt": "2026-10-01T13:44:59.632+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "fc3ed591bce7706e",
@@ -797,7 +417,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-09-30T20:28:21.415+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "b5d5742deac006ac",
@@ -807,7 +427,7 @@
       "kind": "招聘公告",
       "source": "珠海市公职招考",
       "foundAt": "2026-09-30T13:26:30.920+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "3be79946cfc59829",
@@ -817,7 +437,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-09-29T20:45:19.565+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "4b64c51e62c59d50",
@@ -827,7 +447,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-09-23T19:28:31.786+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "f8153fee2ef384ab",
@@ -837,7 +457,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-09-23T19:28:31.786+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "63f5030c2607e77c",
@@ -847,7 +467,7 @@
       "kind": "公示",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-09-22T19:30:40.383+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "e82d650f7a222a9b",
@@ -857,7 +477,7 @@
       "kind": "招聘公告",
       "source": "广州市越秀区招考",
       "foundAt": "2026-09-21T20:41:41.362+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "1347d11f8d8faa1e",
@@ -867,7 +487,7 @@
       "kind": "招聘公告",
       "source": "西安市人民政府招考信息",
       "foundAt": "2026-09-19T18:52:36.543+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "2482f2a531f38ff6",
@@ -877,28 +497,448 @@
       "kind": "招聘公告",
       "source": "西安市人民政府招考信息",
       "foundAt": "2026-09-19T18:52:36.543+08:00",
-      "new": true
+      "new": false
+    },
+    {
+      "id": "58669498f8120685",
+      "title": "广州市越秀区光塔街2026年公开招聘辅助人员公告 2026-09-11",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_11001927.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-11T19:14:21.955+08:00",
+      "new": false
+    },
+    {
+      "id": "19169e63e9c5ee6c",
+      "title": "越秀区机关事务管理局关于公开招聘辅助人员的公告 2026-09-10",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10999967.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-10T19:13:00.442+08:00",
+      "new": false
+    },
+    {
+      "id": "2f0625560ab1c131",
+      "title": "广州市越秀区人民政府梅花村街道办事处面向社会公开招聘辅助人员公告 2026-09-09",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10996499.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-09T12:35:26.675+08:00",
+      "new": false
+    },
+    {
+      "id": "7205e22cf7435b6e",
+      "title": "珠海市教育局2026年秋季面向社会公开招聘直属学校事业编制教师公告",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3939150.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-09-08T19:11:58.937+08:00",
+      "new": false
+    },
+    {
+      "id": "04d76ed0cc69705a",
+      "title": "登峰街道办事处公开招聘辅助人员公告 2026-08-31",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10984520.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "56aa7818072c8b37",
+      "title": "广州市越秀区农林街除四害消毒管理站关于公开招聘工作人员的公告 2026-08-07",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10956575.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "3fb104227ad3f856",
+      "title": "越秀区华乐街道办事处公开招聘综合救助窗口工作人员的公告 2026-07-23",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10914365.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "69d5fc7ab570bb11",
+      "title": "“百万英才汇南粤”——广州市越秀区教育局2026年上半年第二批公开招聘事业编制教师公告 2026-06-10",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10849865.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "75eb4d9559994cf9",
+      "title": "流花街2026年公开招聘辅助人员公告 2026-06-04",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10840947.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "137681dc44203e5e",
+      "title": "越秀区梅花村街道办事处面向社会公开招聘辅助人员公告 2026-06-01",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10836261.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "8ed0fb3fd48ed000",
+      "title": "广州市越秀区农林街道办事处关于公开招聘辅助人员的公告 2026-06-01",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10835460.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "4b4f9800e43873d9",
+      "title": "中共广州市越秀区纪委关于2026年公开招聘合同制工作人员笔试成绩及进入面试人员名单的公告 2026-05-13",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10810366.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "4825d54f65a97135",
+      "title": "越秀区梅花村街道办事处面向社会公开招聘辅助人员公告 2026-05-12",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_10809076.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "ed82df05ab5ef310",
+      "title": "珠海城市职业技术学院2025年下半年公开招聘事业编制教师拟录用人员名...",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3932047.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "8522a8812b42df18",
+      "title": "珠海市教育局2026年暑期面向社会公开招聘所属学校事业编制教师公告",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3923121.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "85152baab4c1b884",
+      "title": "珠海市卫生健康局直属事业单位2026年公开招聘博士和高级职称人员公告",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3922820.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "27071d727755a0fd",
+      "title": "中共珠海市委老干部局关于广东省事业单位2026年集中公开招聘高校毕业...",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3919607.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "234b603d8c9b08c6",
+      "title": "珠海市北京师范大学香山中学2026年夏季面向社会公开招聘事业编制教师...",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3918385.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "305ddacd3548c675",
+      "title": "珠海市技师学院关于广东省事业单位2026年集中公开招聘高校毕业生拟聘...",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3912441.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "9331746d490aeff8",
+      "title": "珠海市投资服务署关于2026年集中公开招聘高校毕业生拟聘用人员名单的...",
+      "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/content/post_3911032.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "珠海市公职招考",
+      "foundAt": "2026-09-07T23:48:40.439+08:00",
+      "new": false
+    },
+    {
+      "id": "2f4a248a92b173a8",
+      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2026年下半年西安市事业单位公开招聘工作人员的公告",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2094612371989401601.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "8367b80bd024726c",
+      "title": "西安市委编办关于2026年所属事业单位公开招聘工作人员拟聘用人员的公示",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2079767900058054657.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "fd279e0b0659566a",
+      "title": "西安市教育局关于2026年直属事业单位公开招聘工作人员第一批拟聘用人员的公示",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2079766721292980226.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "509ced5d850e95d3",
+      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2026年西安市事业单位公开招聘高层次及紧缺特殊专业人才的公告",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2054741847663222786.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "ec38da940649dc65",
+      "title": "中共西安市委组织部西安市人力资源和社会保障局关于削减和取消2026年西安市事业单位公开招聘（募）工作人员部分岗位招聘计划的公告",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2031938501023465473.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "ea46d8603ae659c9",
+      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2025年下半年西安市事业单位公开招聘工作人员笔试成绩查询和有关事项安排的公告",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1982998167804219394.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "bf236316deecf9d6",
+      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2025年下半年西安市事业单位公开招聘拟加分退役士兵情况的公示",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1978656381350744066.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "f59d72b74167de97",
+      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2025年下半年西安市事业单位公开招聘工作人员的公告",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1960179596680785922.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "39d53d41d09d4795",
+      "title": "西安市长安区人力资源和社会保障局关于2025年第二批长安区事业单位公开招聘工作人员拟聘用人员的公示",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1958722731298525185.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "46b4401b6cb294ee",
+      "title": "共青团西安市委员会关于2025年事业单位公开招聘拟聘用人员的公示",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/1958721308632670210.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "d46cd7e50bfda739",
+      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2026年下半年西安市事业单位公开招聘工作人员的公告 市人事考试中心 2026-09-01",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2094612371989401601.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "0a5ea65c403d32f7",
+      "title": "西安市委编办关于2026年所属事业单位公开招聘工作人员拟聘用人员的公示 市人事考试中心 2026-07-21",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2079767900058054657.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "876788b65539f9f2",
+      "title": "西安市教育局关于2026年直属事业单位公开招聘工作人员第一批拟聘用人员的公示 市人事考试中心 2026-07-16",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2079766721292980226.html",
+      "peMention": false,
+      "kind": "公示",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "0c5e68e8a3342f51",
+      "title": "中共西安市委组织部西安市人力资源和社会保障局关于2026年西安市事业单位公开招聘高层次及紧缺特殊专业人才的公告 市人事考试中心 2026-05-14",
+      "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2054741847663222786.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "西安市人民政府招考信息",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "98a210eec465a2fa",
+      "title": "附件1：2026年下半年西安市事业单位公开招聘工作人员岗位表",
+      "url": "http://1.85.18.184/1209014056234913794.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "2026下半年市事业单位招聘公告页",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "ac1692ddc6ba1dec",
+      "title": "附件2：西安市2026年事业单位公开招聘自主就业退役士兵加分申请表.doc",
+      "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/01/202609011019243452627.doc",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "2026下半年市事业单位招聘公告页",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "d8e2907402d35497",
+      "title": "附件3：事业单位公开招聘分类考试公共科目笔试考试大纲（2026年版）.pdf",
+      "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/01/202609011019300059074.pdf",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "2026下半年市事业单位招聘公告页",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
+    },
+    {
+      "id": "51941a09f1294a08",
+      "title": "附件4：事业单位公开招聘违纪违规行为处理规定.doc",
+      "url": "https://www.xa.gov.cn/web_files/xian/file/2026/09/01/202609011021076919435.doc",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "2026下半年市事业单位招聘公告页",
+      "foundAt": "2026-09-07T16:27:25.627+08:00",
+      "new": false
     }
   ],
   "seen": {
-    "2f4a248a92b173a8": "2026-09-07T16:27:25.627+08:00",
-    "8367b80bd024726c": "2026-09-07T16:27:25.627+08:00",
-    "fd279e0b0659566a": "2026-09-07T16:27:25.627+08:00",
-    "509ced5d850e95d3": "2026-09-07T16:27:25.627+08:00",
-    "ec38da940649dc65": "2026-09-07T16:27:25.627+08:00",
-    "ea46d8603ae659c9": "2026-09-07T16:27:25.627+08:00",
-    "bf236316deecf9d6": "2026-09-07T16:27:25.627+08:00",
-    "f59d72b74167de97": "2026-09-07T16:27:25.627+08:00",
-    "39d53d41d09d4795": "2026-09-07T16:27:25.627+08:00",
-    "46b4401b6cb294ee": "2026-09-07T16:27:25.627+08:00",
-    "d46cd7e50bfda739": "2026-09-07T16:27:25.627+08:00",
-    "0a5ea65c403d32f7": "2026-09-07T16:27:25.627+08:00",
-    "876788b65539f9f2": "2026-09-07T16:27:25.627+08:00",
-    "0c5e68e8a3342f51": "2026-09-07T16:27:25.627+08:00",
-    "98a210eec465a2fa": "2026-09-07T16:27:25.627+08:00",
-    "ac1692ddc6ba1dec": "2026-09-07T16:27:25.627+08:00",
-    "d8e2907402d35497": "2026-09-07T16:27:25.627+08:00",
-    "51941a09f1294a08": "2026-09-07T16:27:25.627+08:00",
+    "000cbcbacc298d8e": "2026-12-18T20:33:02.232+08:00",
+    "7b85df12b1260466": "2026-12-14T21:55:21.446+08:00",
+    "c0f8f69e9c4ee3da": "2026-12-11T22:56:24.518+08:00",
+    "8cf0de54c1c5ff1e": "2026-12-04T21:41:11.492+08:00",
+    "e07d7368f85d4b93": "2026-12-01T05:19:34.536+08:00",
+    "27a4161b06c9fc98": "2026-11-27T02:22:54.315+08:00",
+    "ef02cedde0c7be2d": "2026-11-26T16:06:55.843+08:00",
+    "110dc7548f064d2b": "2026-11-23T15:26:32.146+08:00",
+    "e5dd884d14c9d516": "2026-11-23T15:26:32.146+08:00",
+    "7cf76451baab572d": "2026-11-23T15:26:32.146+08:00",
+    "0e31e427cf93bfc9": "2026-11-16T14:18:20.009+08:00",
+    "d7d741c268e66364": "2026-11-10T00:18:47.525+08:00",
+    "40fdb8e0eb8e91fb": "2026-11-09T14:14:32.688+08:00",
+    "73da75bebdde275e": "2026-11-05T14:36:24.176+08:00",
+    "b0c004c9106d7ed5": "2026-11-04T00:09:55.275+08:00",
+    "0081b27141b79274": "2026-11-02T13:55:00.546+08:00",
+    "c6bde92504d918ca": "2026-10-29T20:53:25.024+08:00",
+    "39bbc13b31b7c4df": "2026-10-29T13:40:02.122+08:00",
+    "c0bb46a4be207c39": "2026-10-29T13:40:02.122+08:00",
+    "ccbeeefd6eca03d4": "2026-10-28T13:32:11.711+08:00",
+    "728c81509dd0e890": "2026-10-23T12:41:19.444+08:00",
+    "0edf9879294e96b9": "2026-10-22T19:43:58.406+08:00",
+    "c2610a77c0d81baa": "2026-10-21T19:41:22.772+08:00",
+    "470810da22f4943c": "2026-10-21T12:38:12.473+08:00",
+    "d34d62957d4c9c6d": "2026-10-21T12:38:12.473+08:00",
+    "bf363ef5ec15e3ed": "2026-10-16T19:15:46.635+08:00",
+    "e556ca81ea3548a9": "2026-10-16T19:15:46.635+08:00",
+    "7674ad4b6a4d5074": "2026-10-14T12:46:56.325+08:00",
+    "da3f98614a908220": "2026-10-13T23:54:29.316+08:00",
+    "15561c7917a8d9ed": "2026-10-13T14:43:08.985+08:00",
+    "fe2d92a8eba8853c": "2026-10-10T20:24:47.608+08:00",
+    "2b982559fb5a9492": "2026-10-10T20:24:47.608+08:00",
+    "6a3e1ee9f862b233": "2026-10-08T21:21:10.542+08:00",
+    "fc3ed591bce7706e": "2026-09-30T20:28:21.415+08:00",
+    "b5d5742deac006ac": "2026-09-30T13:26:30.920+08:00",
+    "3be79946cfc59829": "2026-09-29T20:45:19.565+08:00",
+    "4b64c51e62c59d50": "2026-09-23T19:28:31.786+08:00",
+    "f8153fee2ef384ab": "2026-09-23T19:28:31.786+08:00",
+    "63f5030c2607e77c": "2026-09-22T19:30:40.383+08:00",
+    "e82d650f7a222a9b": "2026-09-21T20:41:41.362+08:00",
+    "1347d11f8d8faa1e": "2026-09-19T18:52:36.543+08:00",
+    "2482f2a531f38ff6": "2026-09-19T18:52:36.543+08:00",
+    "1c1cb18ec46ff970": "2026-09-19T18:52:36.543+08:00",
+    "0cf6a2280647004e": "2026-09-19T18:52:36.543+08:00",
+    "b1525b311b690500": "2026-09-18T12:37:10.110+08:00",
+    "3061782e77e18670": "2026-09-15T19:38:53.986+08:00",
+    "5a8be0fec9be9c1f": "2026-09-15T19:38:53.986+08:00",
+    "06fe58d7ca94c6d9": "2026-09-15T12:48:43.147+08:00",
+    "3ee9c2de4ad95119": "2026-09-15T12:48:43.147+08:00",
+    "612e3bbb9c51b311": "2026-09-15T12:48:43.147+08:00",
+    "07b6a78bacbe2299": "2026-09-15T12:48:43.147+08:00",
+    "bd5e2a862563a43c": "2026-09-11T19:14:21.955+08:00",
+    "58669498f8120685": "2026-09-11T19:14:21.955+08:00",
+    "8687cc91437e4c6c": "2026-09-11T00:20:53.237+08:00",
+    "19169e63e9c5ee6c": "2026-09-10T19:13:00.442+08:00",
+    "2f0625560ab1c131": "2026-09-09T12:35:26.675+08:00",
+    "7205e22cf7435b6e": "2026-09-08T19:11:58.937+08:00",
+    "1ee754b873b336ff": "2026-09-08T12:29:01.700+08:00",
     "e5a971634b93c65e": "2026-09-07T23:48:40.439+08:00",
     "31069d7c608e27c8": "2026-09-07T23:48:40.439+08:00",
     "763dfb6eb61b9061": "2026-09-07T23:48:40.439+08:00",
@@ -937,63 +977,23 @@
     "9331746d490aeff8": "2026-09-07T23:48:40.439+08:00",
     "f5649488e4831018": "2026-09-07T23:48:40.439+08:00",
     "9151883bd67dc91d": "2026-09-07T23:48:40.439+08:00",
-    "1ee754b873b336ff": "2026-09-08T12:29:01.700+08:00",
-    "7205e22cf7435b6e": "2026-09-08T19:11:58.937+08:00",
-    "2f0625560ab1c131": "2026-09-09T12:35:26.675+08:00",
-    "19169e63e9c5ee6c": "2026-09-10T19:13:00.442+08:00",
-    "8687cc91437e4c6c": "2026-09-11T00:20:53.237+08:00",
-    "bd5e2a862563a43c": "2026-09-11T19:14:21.955+08:00",
-    "58669498f8120685": "2026-09-11T19:14:21.955+08:00",
-    "06fe58d7ca94c6d9": "2026-09-15T12:48:43.147+08:00",
-    "3ee9c2de4ad95119": "2026-09-15T12:48:43.147+08:00",
-    "612e3bbb9c51b311": "2026-09-15T12:48:43.147+08:00",
-    "07b6a78bacbe2299": "2026-09-15T12:48:43.147+08:00",
-    "3061782e77e18670": "2026-09-15T19:38:53.986+08:00",
-    "5a8be0fec9be9c1f": "2026-09-15T19:38:53.986+08:00",
-    "b1525b311b690500": "2026-09-18T12:37:10.110+08:00",
-    "1347d11f8d8faa1e": "2026-09-19T18:52:36.543+08:00",
-    "2482f2a531f38ff6": "2026-09-19T18:52:36.543+08:00",
-    "1c1cb18ec46ff970": "2026-09-19T18:52:36.543+08:00",
-    "0cf6a2280647004e": "2026-09-19T18:52:36.543+08:00",
-    "e82d650f7a222a9b": "2026-09-21T20:41:41.362+08:00",
-    "63f5030c2607e77c": "2026-09-22T19:30:40.383+08:00",
-    "4b64c51e62c59d50": "2026-09-23T19:28:31.786+08:00",
-    "f8153fee2ef384ab": "2026-09-23T19:28:31.786+08:00",
-    "3be79946cfc59829": "2026-09-29T20:45:19.565+08:00",
-    "b5d5742deac006ac": "2026-09-30T13:26:30.920+08:00",
-    "fc3ed591bce7706e": "2026-09-30T20:28:21.415+08:00",
-    "6a3e1ee9f862b233": "2026-10-08T21:21:10.542+08:00",
-    "fe2d92a8eba8853c": "2026-10-10T20:24:47.608+08:00",
-    "2b982559fb5a9492": "2026-10-10T20:24:47.608+08:00",
-    "15561c7917a8d9ed": "2026-10-13T14:43:08.985+08:00",
-    "da3f98614a908220": "2026-10-13T23:54:29.316+08:00",
-    "7674ad4b6a4d5074": "2026-10-14T12:46:56.325+08:00",
-    "bf363ef5ec15e3ed": "2026-10-16T19:15:46.635+08:00",
-    "e556ca81ea3548a9": "2026-10-16T19:15:46.635+08:00",
-    "470810da22f4943c": "2026-10-21T12:38:12.473+08:00",
-    "d34d62957d4c9c6d": "2026-10-21T12:38:12.473+08:00",
-    "c2610a77c0d81baa": "2026-10-21T19:41:22.772+08:00",
-    "0edf9879294e96b9": "2026-10-22T19:43:58.406+08:00",
-    "728c81509dd0e890": "2026-10-23T12:41:19.444+08:00",
-    "ccbeeefd6eca03d4": "2026-10-28T13:32:11.711+08:00",
-    "39bbc13b31b7c4df": "2026-10-29T13:40:02.122+08:00",
-    "c0bb46a4be207c39": "2026-10-29T13:40:02.122+08:00",
-    "c6bde92504d918ca": "2026-10-29T20:53:25.024+08:00",
-    "0081b27141b79274": "2026-11-02T13:55:00.546+08:00",
-    "b0c004c9106d7ed5": "2026-11-04T00:09:55.275+08:00",
-    "73da75bebdde275e": "2026-11-05T14:36:24.176+08:00",
-    "40fdb8e0eb8e91fb": "2026-11-09T14:14:32.688+08:00",
-    "d7d741c268e66364": "2026-11-10T00:18:47.525+08:00",
-    "0e31e427cf93bfc9": "2026-11-16T14:18:20.009+08:00",
-    "110dc7548f064d2b": "2026-11-23T15:26:32.146+08:00",
-    "e5dd884d14c9d516": "2026-11-23T15:26:32.146+08:00",
-    "7cf76451baab572d": "2026-11-23T15:26:32.146+08:00",
-    "ef02cedde0c7be2d": "2026-11-26T16:06:55.843+08:00",
-    "27a4161b06c9fc98": "2026-11-27T02:22:54.315+08:00",
-    "e07d7368f85d4b93": "2026-12-01T05:19:34.536+08:00",
-    "8cf0de54c1c5ff1e": "2026-12-04T21:41:11.492+08:00",
-    "c0f8f69e9c4ee3da": "2026-12-11T22:56:24.518+08:00",
-    "7b85df12b1260466": "2026-12-14T21:55:21.446+08:00",
-    "000cbcbacc298d8e": "2026-12-18T20:33:02.232+08:00"
+    "2f4a248a92b173a8": "2026-09-07T16:27:25.627+08:00",
+    "8367b80bd024726c": "2026-09-07T16:27:25.627+08:00",
+    "fd279e0b0659566a": "2026-09-07T16:27:25.627+08:00",
+    "509ced5d850e95d3": "2026-09-07T16:27:25.627+08:00",
+    "ec38da940649dc65": "2026-09-07T16:27:25.627+08:00",
+    "ea46d8603ae659c9": "2026-09-07T16:27:25.627+08:00",
+    "bf236316deecf9d6": "2026-09-07T16:27:25.627+08:00",
+    "f59d72b74167de97": "2026-09-07T16:27:25.627+08:00",
+    "39d53d41d09d4795": "2026-09-07T16:27:25.627+08:00",
+    "46b4401b6cb294ee": "2026-09-07T16:27:25.627+08:00",
+    "d46cd7e50bfda739": "2026-09-07T16:27:25.627+08:00",
+    "0a5ea65c403d32f7": "2026-09-07T16:27:25.627+08:00",
+    "876788b65539f9f2": "2026-09-07T16:27:25.627+08:00",
+    "0c5e68e8a3342f51": "2026-09-07T16:27:25.627+08:00",
+    "98a210eec465a2fa": "2026-09-07T16:27:25.627+08:00",
+    "ac1692ddc6ba1dec": "2026-09-07T16:27:25.627+08:00",
+    "d8e2907402d35497": "2026-09-07T16:27:25.627+08:00",
+    "51941a09f1294a08": "2026-09-07T16:27:25.627+08:00"
   }
 }
