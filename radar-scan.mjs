@@ -5,6 +5,7 @@
  */
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { createSeen, describeError, fetchText, isRecent, lastOk } from "./scan-common.mjs";
 
 const UA = "Mozilla/5.0 (compatible; XianPeTeacherRadar/1.0; +https://git5018-xb.github.io/radar.html)";
 const NOW = new Date();
@@ -41,18 +42,6 @@ function idOf(url, title) {
   return createHash("sha1").update(url + "|" + title).digest("hex").slice(0, 16);
 }
 
-async function fetchText(url) {
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), 20000);
-  try {
-    const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "text/html" }, signal: ctrl.signal, redirect: "follow" });
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    return await res.text();
-  } finally {
-    clearTimeout(t);
-  }
-}
-
 function extract(html, base) {
   const hits = [];
   const re = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
@@ -80,45 +69,42 @@ function extract(html, base) {
 }
 
 const prev = existsSync("radar-updates.json") ? JSON.parse(readFileSync("radar-updates.json", "utf8")) : { hits: [] };
-const prevIds = new Set((prev.hits || []).map((h) => h.id));
+const seen = createSeen(prev, "foundAt");
 
-const sources = [];
-let hits = [...(prev.hits || [])];
+const byId = new Map((prev.hits || []).map((h) => [h.id, h]));
 
-for (const src of SOURCES) {
+const sources = await Promise.all(SOURCES.map(async (src) => {
   const row = { id: src.id, name: src.name, url: src.url, ok: false, error: null, found: 0 };
   try {
-    const html = strip(await fetchText(src.url));
-    const found = extract(html, src.url).map((h) => ({
-      ...h,
-      source: src.name,
-      foundAt: prevIds.has(h.id) ? (prev.hits.find((x) => x.id === h.id)?.foundAt || stamp) : stamp,
-      new: !prevIds.has(h.id),
-    }));
+    const html = strip(await fetchText(src.url, { headers: { "User-Agent": UA, Accept: "text/html" } }));
+    const found = extract(html, src.url);
     row.ok = true;
     row.found = found.length;
-    for (const h of found) {
-      const i = hits.findIndex((x) => x.id === h.id);
-      if (i >= 0) hits[i] = { ...hits[i], ...h, new: hits[i].new || h.new };
-      else hits.push(h);
-    }
+    for (const h of found) byId.set(h.id, { ...byId.get(h.id), ...h, source: src.name });
   } catch (e) {
-    row.error = e instanceof Error ? e.message : String(e);
+    row.error = describeError(e);
   }
-  sources.push(row);
-}
+  row.lastOk = lastOk(prev, src.id, row.ok, stamp);
+  return row;
+}));
+
+let hits = [...byId.values()].map((h) => {
+  const foundAt = seen.first(h.id, stamp);
+  return { ...h, foundAt, new: isRecent(foundAt, NOW) };
+});
 
 hits.sort((a, b) => String(b.foundAt).localeCompare(String(a.foundAt)));
 if (hits.length > 80) hits = hits.slice(0, 80);
 
 const out = {
   updatedAt: stamp,
-  cadence: "每个工作时段约 2 小时检查一次官方网站（不是按秒刷新）",
+  cadence: "白天每隔几小时检查一次官方网站（不是按秒刷新）",
   note: "只收录官方页面上的招聘/招考标题。没有岗位表时不会编造体育教师岗位，也不会自行标事业编。",
   sources,
   peNew: hits.filter((h) => h.peMention && h.new).length,
   newCount: hits.filter((h) => h.new).length,
   hits,
+  seen: seen.dump(),
 };
 
 writeFileSync("radar-updates.json", JSON.stringify(out, null, 2));

@@ -352,14 +352,14 @@ document.getElementById("btn-export").onclick=()=>{
 function renderFeed(d){
   const box=document.getElementById("watch");
   if(!d){box.innerHTML="<h3>官网盯梢</h3><p>暂时读不到盯梢结果。职位库仍是 2026-10-30 的国考简章。</p>";return;}
-  const src=(d.sources||[]).map(s=>`${esc(s.name)}：${s.ok?"已检查 "+s.found+" 条":"没连上"}`).join("；");
+  const src=(d.sources||[]).map(s=>`${esc(s.name)}：${s.ok?"已检查 "+s.found+" 条":"没连上，请自己打开官网看"+(s.lastOk?"（上次连上是 "+esc(s.lastOk.slice(0,10))+"）":"")}`).join("；");
   const fresh=(d.hits||[]).filter(h=>h.isNew);
   const show=(fresh.length?fresh:d.hits||[]).slice(0,8);
   box.innerHTML=`<h3>官网盯梢</h3>
     <p>上次检查：${esc(d.updatedAt||"")}。${esc(d.cadence||"")}</p>
     <p>${esc(d.note||"")}</p>
     <p style="color:var(--muted);font-size:13px">${src}</p>
-    <p>${fresh.length?`比上次多了 ${fresh.length} 条官方标题。`:"这次没有新标题。下面是已经在盯的公告。"} <button class="btn" id="btn-refresh-watch" type="button">刷新盯梢结果</button></p>
+    <p>${fresh.length?`最近 3 天新出现 ${fresh.length} 条官方标题。`:"最近 3 天没有新标题。下面是已经在盯的公告。"} <button class="btn" id="btn-refresh-watch" type="button">刷新盯梢结果</button></p>
     <ul>${show.map(h=>`<li>${h.isNew?'<span class="new">新</span> ':""}<a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.title)}</a> <span style="color:var(--muted)">${esc(h.source)}</span></li>`).join("")}</ul>`;
   document.getElementById("btn-refresh-watch").onclick=pullFeed;
 }

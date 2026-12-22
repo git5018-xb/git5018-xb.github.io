@@ -5,6 +5,7 @@
  */
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { createSeen, describeError, fetchText as fetchPage, isRecent, lastOk } from "./scan-common.mjs";
 
 const UA = "Mozilla/5.0 (compatible; PeGradCivilRadar/1.0; +https://git5018-xb.github.io/kaogong.html)";
 const NOW = new Date();
@@ -15,21 +16,7 @@ const HB = "8a81f6eca0221f1401a0242759fc0000";
 function idOf(url, title) {
   return createHash("sha1").update(url + "|" + title).digest("hex").slice(0, 16);
 }
-async function fetchText(url) {
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), 20000);
-  try {
-    const res = await fetch(url, {
-      headers: { "User-Agent": UA, Accept: "text/html,application/json" },
-      signal: ctrl.signal,
-      redirect: "follow",
-    });
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    return await res.text();
-  } finally {
-    clearTimeout(t);
-  }
-}
+const fetchText = (url) => fetchPage(url, { headers: { "User-Agent": UA, Accept: "text/html,application/json" } });
 function textOf(s) {
   return String(s || "")
     .replace(/<[^>]+>/g, " ")
@@ -149,7 +136,7 @@ const SOURCES = [
 const prev = existsSync("kaogong-updates.json")
   ? JSON.parse(readFileSync("kaogong-updates.json", "utf8"))
   : { hits: [] };
-const prevMap = new Map((prev.hits || []).map((h) => [h.id, h]));
+const seen = createSeen(prev, "firstSeen");
 const sources = [];
 const hits = [];
 
@@ -161,16 +148,13 @@ for (const src of SOURCES) {
     row.ok = true;
     row.found = got.hits.length;
     for (const h of got.hits) {
-      const old = prevMap.get(h.id);
-      hits.push({
-        ...h,
-        firstSeen: old?.firstSeen || stamp,
-        isNew: !old,
-      });
+      const firstSeen = seen.first(h.id, stamp);
+      hits.push({ ...h, firstSeen, isNew: isRecent(firstSeen, NOW) });
     }
   } catch (e) {
-    row.error = e instanceof Error ? e.name === "AbortError" ? "超时" : e.message : String(e);
+    row.error = describeError(e);
   }
+  row.lastOk = lastOk(prev, src.id, row.ok, stamp);
   sources.push(row);
 }
 
@@ -178,11 +162,12 @@ hits.sort((a, b) => String(b.firstSeen).localeCompare(String(a.firstSeen)) || St
 
 const out = {
   updatedAt: stamp,
-  cadence: "北京时间大约每 2 小时检查一次。不是按秒刷新。",
+  cadence: "白天每隔几小时检查一次。不是按秒刷新。",
   note: "只记录官网标题和链接。看到新公告不会自动写入职位库，也不会编造岗位、工资或报名人数。职位仍以 2026-10-30 入库的招考简章为准，直到有新的官方职位表。",
   sources,
   newCount: hits.filter((h) => h.isNew).length,
   hits: hits.slice(0, 40),
+  seen: seen.dump(),
 };
 
 writeFileSync("kaogong-updates.json", JSON.stringify(out, null, 2) + "\n");
