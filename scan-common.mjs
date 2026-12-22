@@ -1,4 +1,5 @@
 // 两个招考雷达共用：该不该检查、什么算新、抓网页。
+import https from "node:https";
 
 const DAY = 86400e3;
 
@@ -52,9 +53,46 @@ export function describeError(e) {
   return e instanceof Error ? e.message : String(e);
 }
 
+/** 有的官网和默认的密钥交换曲线不兼容。依次换曲线、换 TLS 版本再连，证书照常验证。 */
+const TLS_WAYS = [{ ecdhCurve: "P-256" }, { ecdhCurve: "P-384" }, { ecdhCurve: "P-256", maxVersion: "TLSv1.2" }];
+
+function getOnce(url, options, hops = 3) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, options, (res) => {
+      const { statusCode, headers } = res;
+      if (statusCode >= 300 && statusCode < 400 && headers.location && hops > 0) {
+        res.resume();
+        const next = new URL(headers.location, url);
+        if (next.protocol !== "https:") return reject(new Error("跳转到了非加密网址"));
+        return resolve(getOnce(next, options, hops - 1));
+      }
+      if (statusCode !== 200) {
+        res.resume();
+        return reject(new Error("HTTP " + statusCode));
+      }
+      const parts = [];
+      res.on("data", (d) => parts.push(d)).on("error", reject)
+        .on("end", () => resolve(Buffer.concat(parts).toString("utf8")));
+    });
+    req.on("error", (e) => reject(e.code ? Object.assign(new Error(e.message), { name: e.name, cause: e }) : e));
+  });
+}
+
+export async function fetchCompat(url, { headers, timeoutMs }) {
+  let last;
+  for (const way of TLS_WAYS) {
+    try {
+      return await getOnce(url, { headers, ...way, signal: AbortSignal.timeout(timeoutMs) });
+    } catch (e) {
+      last = e;
+    }
+  }
+  throw last;
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function fetchText(url, { headers = {}, tries = 3, timeoutMs = 20000, waitMs = 3000, fetchImpl = fetch } = {}) {
+export async function fetchText(url, { headers = {}, tries = 3, timeoutMs = 20000, waitMs = 3000, fetchImpl = fetch, compatImpl = fetchCompat } = {}) {
   let last;
   for (let i = 0; i < tries; i++) {
     if (i) await sleep(waitMs * i);
@@ -65,6 +103,13 @@ export async function fetchText(url, { headers = {}, tries = 3, timeoutMs = 2000
       if (res.status >= 400 && res.status < 500 && res.status !== 429) break;
     } catch (e) {
       last = e;
+      if (e?.cause?.code === "ERR_SSL_BAD_ECPOINT") {
+        try {
+          return await compatImpl(url, { headers, timeoutMs });
+        } catch (e2) {
+          last = e2;
+        }
+      }
     }
   }
   throw last;

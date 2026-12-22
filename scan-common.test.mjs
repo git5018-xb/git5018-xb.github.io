@@ -65,3 +65,19 @@ test("抓取失败会重试，成功就停；404 不重试", async () => {
   await assert.rejects(fetchText("https://x", { fetchImpl: async () => { n++; return new Response("", { status: 404 }); }, waitMs: 1 }), /HTTP 404/);
   assert.equal(n, 1);
 });
+
+test("加密握手不兼容时换一种方式再连，其他错误不换", async () => {
+  const fail = (code) => async () => { throw Object.assign(new TypeError("fetch failed"), { cause: { code } }); };
+  const used = [];
+  const compatImpl = async (url, o) => { used.push(o.headers.Accept); return "正文"; };
+  assert.equal(await fetchText("https://x", { headers: { Accept: "text/html" }, fetchImpl: fail("ERR_SSL_BAD_ECPOINT"), compatImpl, waitMs: 1 }), "正文");
+  assert.deepEqual(used, ["text/html"]);
+  await assert.rejects(fetchText("https://x", { fetchImpl: fail("ECONNRESET"), compatImpl, waitMs: 1 }), /fetch failed/);
+  assert.equal(used.length, 1);
+});
+
+test("换方式也连不上时，报告换之后的原因", async () => {
+  const fetchImpl = async () => { throw Object.assign(new TypeError("fetch failed"), { cause: { code: "ERR_SSL_BAD_ECPOINT" } }); };
+  const compatImpl = async () => { throw new Error("HTTP 403"); };
+  await assert.rejects(fetchText("https://x", { fetchImpl, compatImpl, tries: 1 }), /HTTP 403/);
+});
