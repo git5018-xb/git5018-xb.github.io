@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:24:29.886+08:00",
+  "updatedAt": "2026-12-25T00:51:52.256+08:00",
   "cadence": "白天每隔几小时检查一次官方网站（不是按秒刷新）",
   "note": "只收录官方页面上的招聘/招考标题。没有岗位表时不会编造体育教师岗位，也不会自行标事业编。",
   "sources": [
@@ -10,15 +10,15 @@
       "ok": true,
       "error": null,
       "found": 13,
-      "lastOk": "2026-12-24T17:24:29.886+08:00"
+      "lastOk": "2026-12-25T00:51:52.256+08:00"
     },
     {
       "id": "xa-h2",
       "name": "2026下半年市事业单位招聘公告页",
       "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2094612371989401601.html",
-      "ok": true,
-      "error": null,
-      "found": 4,
+      "ok": false,
+      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
+      "found": 0,
       "lastOk": "2026-12-24T17:24:29.886+08:00"
     },
     {
@@ -43,35 +43,35 @@
       "id": "szeb",
       "name": "深圳市教育局公办学校招聘",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/",
-      "ok": true,
-      "error": null,
-      "found": 13,
+      "ok": false,
+      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
+      "found": 0,
       "lastOk": "2026-12-24T17:24:29.886+08:00"
     },
     {
       "id": "yuexiu",
       "name": "广州市越秀区招考",
       "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/",
-      "ok": true,
-      "error": null,
-      "found": 18,
+      "ok": false,
+      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
+      "found": 0,
       "lastOk": "2026-12-24T17:24:29.886+08:00"
     },
     {
       "id": "zhuhai",
       "name": "珠海市公职招考",
       "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/",
-      "ok": true,
-      "error": null,
-      "found": 7,
+      "ok": false,
+      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
+      "found": 0,
       "lastOk": "2026-12-24T17:24:29.886+08:00"
     },
     {
       "id": "fuzhou",
       "name": "福州市政府通知公告",
       "url": "https://www.fuzhou.gov.cn/zwgk/tzgg/",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
       "found": 0,
       "lastOk": "2026-12-24T17:24:29.886+08:00"
     }
