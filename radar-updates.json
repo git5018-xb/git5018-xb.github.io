@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:51:52.256+08:00",
+  "updatedAt": "2026-12-25T10:24:12.306+08:00",
   "cadence": "白天每隔几小时检查一次官方网站（不是按秒刷新）",
   "note": "只收录官方页面上的招聘/招考标题。没有岗位表时不会编造体育教师岗位，也不会自行标事业编。",
   "sources": [
@@ -10,16 +10,16 @@
       "ok": true,
       "error": null,
       "found": 13,
-      "lastOk": "2026-12-25T00:51:52.256+08:00"
+      "lastOk": "2026-12-25T10:24:12.306+08:00"
     },
     {
       "id": "xa-h2",
       "name": "2026下半年市事业单位招聘公告页",
       "url": "https://www.xa.gov.cn/gk/rsxx/gwykl/2094612371989401601.html",
-      "ok": false,
-      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
-      "found": 0,
-      "lastOk": "2026-12-24T17:24:29.886+08:00"
+      "ok": true,
+      "error": null,
+      "found": 4,
+      "lastOk": "2026-12-25T10:24:12.306+08:00"
     },
     {
       "id": "gaoxin",
@@ -43,42 +43,52 @@
       "id": "szeb",
       "name": "深圳市教育局公办学校招聘",
       "url": "https://szeb.sz.gov.cn/home/xxgk/zthd/jszp/gbxx/",
-      "ok": false,
-      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
-      "found": 0,
-      "lastOk": "2026-12-24T17:24:29.886+08:00"
+      "ok": true,
+      "error": null,
+      "found": 13,
+      "lastOk": "2026-12-25T10:24:12.306+08:00"
     },
     {
       "id": "yuexiu",
       "name": "广州市越秀区招考",
       "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/",
-      "ok": false,
-      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
-      "found": 0,
-      "lastOk": "2026-12-24T17:24:29.886+08:00"
+      "ok": true,
+      "error": null,
+      "found": 18,
+      "lastOk": "2026-12-25T10:24:12.306+08:00"
     },
     {
       "id": "zhuhai",
       "name": "珠海市公职招考",
       "url": "https://www.zhuhai.gov.cn/zw/rsxx/gzzk/",
-      "ok": false,
-      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
-      "found": 0,
-      "lastOk": "2026-12-24T17:24:29.886+08:00"
+      "ok": true,
+      "error": null,
+      "found": 7,
+      "lastOk": "2026-12-25T10:24:12.306+08:00"
     },
     {
       "id": "fuzhou",
       "name": "福州市政府通知公告",
       "url": "https://www.fuzhou.gov.cn/zwgk/tzgg/",
-      "ok": false,
-      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
+      "ok": true,
+      "error": null,
       "found": 0,
-      "lastOk": "2026-12-24T17:24:29.886+08:00"
+      "lastOk": "2026-12-25T10:24:12.306+08:00"
     }
   ],
   "peNew": 0,
-  "newCount": 3,
+  "newCount": 4,
   "hits": [
+    {
+      "id": "7cccfee0afbe670f",
+      "title": "广州市越秀区2026年度高校毕业生基层公共就业创业服务岗位公开招聘公告 2026-12-24",
+      "url": "http://www.yuexiu.gov.cn/zwgk/rsxx/gkzkzp/zpgg/content/post_11170491.html",
+      "peMention": false,
+      "kind": "招聘公告",
+      "source": "广州市越秀区招考",
+      "foundAt": "2026-12-25T10:24:12.306+08:00",
+      "new": true
+    },
     {
       "id": "544d088fdc34e43e",
       "title": "珠海市教育局2026年12月面向社会公开招聘直属学校事业编制教师公告",
@@ -868,19 +878,10 @@
       "source": "西安市人民政府招考信息",
       "foundAt": "2026-09-07T16:27:25.627+08:00",
       "new": false
-    },
-    {
-      "id": "98a210eec465a2fa",
-      "title": "附件1：2026年下半年西安市事业单位公开招聘工作人员岗位表",
-      "url": "http://1.85.18.184/1209014056234913794.html",
-      "peMention": false,
-      "kind": "招聘公告",
-      "source": "2026下半年市事业单位招聘公告页",
-      "foundAt": "2026-09-07T16:27:25.627+08:00",
-      "new": false
     }
   ],
   "seen": {
+    "7cccfee0afbe670f": "2026-12-25T10:24:12.306+08:00",
     "544d088fdc34e43e": "2026-12-24T10:24:18.529+08:00",
     "973d8bbf7d1752ba": "2026-12-23T16:55:18.151+08:00",
     "05ec02d5d544742f": "2026-12-23T05:15:28.871+08:00",
