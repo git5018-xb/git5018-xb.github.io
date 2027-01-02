@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:21:15.876+08:00",
+  "updatedAt": "2027-01-02T10:36:21.356+08:00",
   "cadence": "白天每隔几小时检查一次官方网站（不是按秒刷新）",
   "note": "只收录官方页面上的招聘/招考标题。没有岗位表时不会编造体育教师岗位，也不会自行标事业编。",
   "sources": [
@@ -10,7 +10,7 @@
       "ok": true,
       "error": null,
       "found": 13,
-      "lastOk": "2027-01-02T02:21:15.876+08:00"
+      "lastOk": "2027-01-02T10:36:21.356+08:00"
     },
     {
       "id": "xa-h2",
@@ -19,7 +19,7 @@
       "ok": true,
       "error": null,
       "found": 4,
-      "lastOk": "2027-01-02T02:21:15.876+08:00"
+      "lastOk": "2027-01-02T10:36:21.356+08:00"
     },
     {
       "id": "gaoxin",
@@ -46,7 +46,7 @@
       "ok": true,
       "error": null,
       "found": 12,
-      "lastOk": "2027-01-02T02:21:15.876+08:00"
+      "lastOk": "2027-01-02T10:36:21.356+08:00"
     },
     {
       "id": "yuexiu",
@@ -55,7 +55,7 @@
       "ok": true,
       "error": null,
       "found": 18,
-      "lastOk": "2027-01-02T02:21:15.876+08:00"
+      "lastOk": "2027-01-02T10:36:21.356+08:00"
     },
     {
       "id": "zhuhai",
@@ -64,20 +64,20 @@
       "ok": true,
       "error": null,
       "found": 7,
-      "lastOk": "2027-01-02T02:21:15.876+08:00"
+      "lastOk": "2027-01-02T10:36:21.356+08:00"
     },
     {
       "id": "fuzhou",
       "name": "福州市政府通知公告",
       "url": "https://www.fuzhou.gov.cn/zwgk/tzgg/",
-      "ok": false,
-      "error": "连接超时（UND_ERR_CONNECT_TIMEOUT）",
+      "ok": true,
+      "error": null,
       "found": 0,
-      "lastOk": "2027-01-01T18:15:44.129+08:00"
+      "lastOk": "2027-01-02T10:36:21.356+08:00"
     }
   ],
   "peNew": 0,
-  "newCount": 2,
+  "newCount": 1,
   "hits": [
     {
       "id": "6d21908d5d275e12",
@@ -97,7 +97,7 @@
       "kind": "招聘公告",
       "source": "深圳市教育局公办学校招聘",
       "foundAt": "2026-12-30T10:36:07.999+08:00",
-      "new": true
+      "new": false
     },
     {
       "id": "7cccfee0afbe670f",
